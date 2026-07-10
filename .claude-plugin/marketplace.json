@@ -1,0 +1,14 @@
+{
+  "name": "build-with-nav",
+  "owner": {
+    "name": "Navin Ramharak (Build With Nav)"
+  },
+  "plugins": [
+    {
+      "name": "50k-website-builder",
+      "source": "./",
+      "description": "Build cinematic, scroll-animated marketing sites that look like they cost $50,000 or more.",
+      "category": "web-design"
+    }
+  ]
+}

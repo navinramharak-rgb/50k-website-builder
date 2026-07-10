@@ -1,0 +1,20 @@
+{
+  "name": "50k-website-builder",
+  "version": "0.1.1",
+  "description": "Build cinematic, scroll-animated marketing sites that look like they cost $50,000 or more. A GSAP motion system, a signature-move library, a brand-to-build workflow, and in-browser QA.",
+  "author": {
+    "name": "Build With Nav"
+  },
+  "homepage": "https://buildwithnav.com",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "gsap",
+    "scroll-animation",
+    "landing-page",
+    "parallax",
+    "premium",
+    "web-design",
+    "scrollytelling"
+  ]
+}
