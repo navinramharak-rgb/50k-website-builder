@@ -3,7 +3,7 @@
 # $50K Website Builder
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)
-![Version](https://img.shields.io/badge/version-0.1.1-blue.svg)
+![Version](https://img.shields.io/badge/version-0.2.0-blue.svg)
 ![Built with GSAP](https://img.shields.io/badge/built%20with-GSAP-88CE02.svg)
 ![Beginner friendly](https://img.shields.io/badge/beginner-friendly-brightgreen.svg)
 
@@ -24,7 +24,7 @@ That is the whole loop. No build tools, no framework, one folder of plain HTML, 
 A one-page (or multi-page) marketing site that:
 - opens with one signature scroll moment nobody expects, executed flawlessly;
 - moves in every section, with smooth heavy easing and staggered reveals;
-- uses a strong type pairing, a tight palette, and generous space, so it never looks like a template;
+- uses a strong type pairing, a tight palette, and generous space, all drawn from one locked token set, so it never looks like a template;
 - holds 60fps, respects reduced-motion, and still renders cleanly if a script fails to load;
 - is plain HTML, CSS, and JavaScript in one simple folder, so any free host can serve it.
 
@@ -50,10 +50,11 @@ Or:
 
 The assistant will:
 1. ask a few sharp questions about your brand and the one feeling the site must create;
-2. lock a design system (type, palette, space);
-3. pick exactly one signature opener that fits you;
-4. build section by section on the motion system, starting from the included starter site;
-5. QA every animation in a browser, do a mobile pass, and help you deploy.
+2. gather five to eight references with you and write a one-page memo on what they have in common, so the site has a direction instead of looking AI-generic;
+3. lock a design system as tokens (type, palette, space) that every later value has to come from;
+4. pick exactly one signature opener that fits you;
+5. build section by section on the motion system, starting from the included starter site;
+6. QA every animation in a browser, run the premium-eye pass, do a mobile pass, and help you deploy.
 
 Trigger phrases include: build or redesign a website, landing page, or one-pager; "animated site," "scroll animations," "parallax," "premium" or "expensive-looking," "$50k site," "cinematic," "scroll-stopping," or "my site looks generic."
 
@@ -114,8 +115,10 @@ Two ways:
   skills/build-premium-site/
     SKILL.md                            how the assistant builds a $50k-tier site
     references/
+      reference-gathering.md            how to collect references and write the design evidence memo
       motion-system.md                  copy-paste GSAP + ScrollTrigger + SplitText + Lenis code
       signature-moves.md                the library of opener moves; pick one
+      premium-eye.md                    the pre-ship diagnostic, anti-patterns, and glossary
       workflow.md                       the repeatable end-to-end process
       setup-and-deploy.md               the beginner playbook
     assets/starter-template/            a working starter site you can re-brand
@@ -129,6 +132,8 @@ The starter template already carries the full motion system for an example brand
 
 ## Philosophy: the $50k bar
 
+- **Never design from a blank screen.** Five to eight references, each with a job, and a written memo about what they share. This is the most-skipped step and the one that decides whether the craft has anything worth executing on.
+- **One token set.** Every color, space, radius, shadow, and type size comes from a named set. Arbitrary values are what make an AI-built page look assembled out of unrelated prompts.
 - **Every section moves.** Nothing sits static. A page that does not move is a brochure.
 - **One signature opener.** Exactly one move nobody expects, in the first five seconds, executed flawlessly, and never repeated across sites.
 - **Craft over effects.** When something feels average, the answer is a sharper single move plus ruthless cleanup, never more animations.

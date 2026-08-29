@@ -31,7 +31,7 @@ A machine can count the first. We build for the second.
 
 *Why this works: it teaches something true, and the last line lands the brand as the answer. Structured for word-by-word scroll reveal.*
 
-## Visual system
+## Design tokens
 - Background: noir `#0B0B0D`
 - Type: porcelain `#F5F2EC`
 - Accent: champagne gold `#CBA35C` · indices, hands, emphasis words, hover states ONLY

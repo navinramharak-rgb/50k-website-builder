@@ -11,8 +11,8 @@ This folder is a working, battle-tested skeleton of a scroll-stopping one-page s
 ## How to use it (the whole flow)
 
 1. **Copy this folder** and rename it to your project (e.g. `apex-watches/`).
-2. **Fill in BRAND-TEMPLATE.md** and rename it `BRAND.md`. Don't skip fields · the headline and voice matter more than any animation.
-3. **Generate assets** with any AI video/image tool (Higgsfield, Kling, Runway, Midjourney):
+2. **Fill in BRAND-TEMPLATE.md** and rename it `BRAND.md`. Don't skip fields · the headline and voice matter more than any animation. Start at the top: the direction sentence and the 5-8 reference set come before everything else, and the design tokens get written into `:root` before you touch a single section.
+3. **Generate assets** with whatever image or video generation tool you have (or use real footage · real always beats generated for the product itself):
    - Hero video: ultra-slow single camera move, no people, no text, 16:9, ~10s, moody consistent lighting.
    - 4 images: same prompt structure and grading, portrait 3:4.
    - Compress (see the deploy guide for the exact ffmpeg commands) and drop into `assets/` with these names: `hero.mp4`, `hero.webm`, `poster.jpg`, `p1.jpg` … `p4.jpg`.
@@ -21,8 +21,8 @@ This folder is a working, battle-tested skeleton of a scroll-stopping one-page s
    > Read BRAND.md. This folder is a template carrying an example brand (VANTA). Re-brand the entire site to BRAND.md: all copy, the wordmark (nav, preloader, SVG stencil in the hero, footer marquee), the CSS custom properties in :root (palette + fonts), the property/portfolio cards (names, locations, prices or your equivalent items), the stats, and the meta tags. Keep every animation and all engineering exactly as is. The SVG stencil text and its zoom origin must be updated to the new wordmark · recalculate the svgOrigin so the zoom flies through a closed counter of the new name's letters. Then serve locally, scroll the full page down and up 5 times at 1440px and 390px, and fix anything that clips, pops, or overlaps the nav.
 
 5. **Iterate.** Change one thing at a time. Describe physics and timing, not vibes.
-6. **Consider swapping the signature move** (see SIGNATURE-MOVES in the kit) so your sites don't all open the same way.
-7. **Ship it** · follow DEPLOY-GUIDE to put it live in under 10 minutes.
+6. **Consider swapping the signature move** (see `references/signature-moves.md` in the kit) so your sites don't all open the same way.
+7. **Ship it** · follow `references/setup-and-deploy.md` to put it live in under 10 minutes.
 
 ## Rules baked into this code (don't undo them)
 
